@@ -56,7 +56,7 @@ Setelah setiap feature selesai:
 
 ### 5. Jangan percaya training data untuk API library
 
-Expo dan React Navigation berubah cepat. Repo ini pakai **Expo SDK 54** (dipilih agar sejajar dengan `temutani-mobile`, bukan SDK 57 default `create-expo-app` — lihat `library-docs.md` untuk alasannya) — `AGENTS.md` (di-include otomatis di atas) sudah mengingatkan untuk cek dokumentasi versi persis (`docs.expo.dev/versions/v54.0.0/`) sebelum pakai API baru. Sebelum memakai API yang kamu tidak 100% yakin, baca `context/library-docs.md` dan/atau dokumentasi resmi terbaru. Jika ragu, katakan ragu — jangan mengarang API.
+Expo dan React Navigation berubah cepat. Repo ini pakai **Expo SDK 57** (di-upgrade dari SDK 54 pada 2026-09-15 karena Expo Go di device user sudah SDK 57 — lihat `library-docs.md` untuk histori lengkap downgrade→upgrade-nya; **jsi-mobile sudah tidak disengajakan sejajar dengan `temutani-mobile`** setelah upgrade ini) — `AGENTS.md` (di-include otomatis di atas) sudah mengingatkan untuk cek dokumentasi versi persis (`docs.expo.dev/versions/v57.0.0/`) sebelum pakai API baru. Sebelum memakai API yang kamu tidak 100% yakin, baca `context/library-docs.md` dan/atau dokumentasi resmi terbaru. Jika ragu, katakan ragu — jangan mengarang API.
 
 ### 6. Backend/schema bukan milik repo ini
 
